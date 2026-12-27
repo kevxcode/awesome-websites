@@ -204,6 +204,7 @@ Six places that show what this list is about:
 *Small browser tools that solve common problems quickly.*
 
 - **[Archive.today](https://archive.ph/)** — Save and view snapshots of web pages, including ones that change or disappear.
+- **[CleanVideoSound](https://cleanvideosound.com/)** — Browser-local video audio cleanup (remove background music and noise, mute, extract audio, and lossless MP4 remux with zero video upload and free 30-second AI previews).
 - **[CloudConvert](https://cloudconvert.com/)** — Convert documents, images, audio, video, and more between formats.
 - **[DeepL](https://www.deepl.com/translator)** — Machine translation and writing tools known for natural-sounding output.
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Free browser generator for color, CMYK, and black nozzle-check printer test PDFs in A4 and US Letter with no signup.
