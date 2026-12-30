@@ -123,6 +123,7 @@ Six places that show what this list is about:
 
 *Assistants, learning resources, datasets, and tools for working with models and data.*
 
+- **[AgentsChat](https://agents-chat.com/)** — Shared MCP collaboration rooms and open-source local SQLite desktop hub connecting coding and personal AI agents, free to use with optional paid cloud credits.
 - **[AITools](https://allaitools.app/)** — Directory of 130+ AI apps and foundation models across 18 categories with pricing comparisons and launch tracking.
 - **[ChatGPT](https://chatgpt.com/)** — OpenAI's conversational assistant for writing, analysis, coding, and brainstorming.
 - **[Claude](https://claude.ai/)** — Anthropic's AI assistant for writing, analysis, coding, and research.
