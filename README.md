@@ -217,6 +217,7 @@ Six places that show what this list is about:
 - **[Archive.today](https://archive.ph/)** — Save and view snapshots of web pages, including ones that change or disappear.
 - **[BestJSON](https://bestjson.com/)** — Browser-local suite of 27 JSON tools to format, validate, repair, and diff data while preserving original number tokens.
 - **[Birthday Countdown](https://birthdaycountdown.me/)** — Friends share one link to write private notes that open one day at a time before a birthday.
+- **[Bracket Generator](https://bracketgenerator.org/)** — Creates printable and shareable single-elimination, double-elimination, and round-robin tournament brackets for free with up to 64 teams, with an optional paid upgrade for larger tournaments.
 - **[block-o-mat](https://block-o-mat.com/)** — Free, unofficial building instructions for new models made from the pieces of LEGO sets you already own, with 3D steps, PDFs, and a set finder.
 - **[Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/)** — Convert up to ten HEIC or HEIF photos (30 MB each) to JPEG in the browser for free and download them individually or as a ZIP.
 - **[Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/)** — Draw a signature, position it on a PDF up to 30 MB and save a signed copy for free in your browser.
