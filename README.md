@@ -253,6 +253,7 @@ Six places that show what this list is about:
 - **[Wayback Machine](https://web.archive.org/)** — Browse archived versions of web pages from the Internet Archive.
 - **[Wolfram Alpha](https://www.wolframalpha.com/)** — Computational answers for math, science, geography, and everyday questions.
 - **[XE Currency Converter](https://www.xe.com/currencyconverter/)** — Live exchange rates and a straightforward currency converter.
+- **[Zetrenoid](https://zetrenoid.com/)** - Free browser tools for CSV, Excel, JSONL, Parquet and SQLite files: clean, validate, diff, merge, split, view and convert without an account.
 
 <p align="right"><sub><a href="#contents">↑ Back to contents</a></sub></p>
 
