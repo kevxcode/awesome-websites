@@ -288,6 +288,7 @@ Six places that show what this list is about:
 - **[Seat61](https://www.seat61.com/)** — Mark Smith's comprehensive guide to train travel in Europe and beyond.
 - **[Smartest Country Games](https://smartestcountrygames.com/)** — Free browser-based 1v1 world trivia duel covering flags, capitals, geography, history, science, and math with Elo-weighted country leaderboards and a daily challenge.
 - **[SunCalc](https://www.suncalc.org/)** — Interactive sun and moon calculator for any location and date.
+- **[Walk and Guess](https://walkandguess.com/)** — Free browser-based 3D city-walking geography game across hundreds of historic cities in 180+ countries with real-time weather and cultural heritage cards.
 - **[Wikivoyage](https://www.wikivoyage.org/)** — Free, collaborative travel guide with practical destination information.
 - **[Windy](https://www.windy.com/)** — Interactive weather maps with wind, rain, waves, and forecast layers.
 
