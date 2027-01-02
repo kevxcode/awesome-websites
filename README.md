@@ -243,6 +243,7 @@ Six places that show what this list is about:
 - **[QR Code Monkey](https://www.qrcode-monkey.com/)** — Custom QR code generator with high-resolution export options.
 - **[RandomMovie](https://randommovie.app/)** — Free, no-login random movie and TV picker with genre, decade, and streaming filters, group swipe rooms, and a daily movie quiz.
 - **[Rolo8](https://rolo8.com/)** — Free no-sign-up Magic 8 Ball and decision tool with classic, witty, yes-or-no, and custom answer sets.
+- **[SeatedRight](https://seatedright.com/)** — Free browser-local wedding and event seating chart maker with Excel/CSV import, conflict checks, 24x36 PDF posters, kitchen allergy sheets, and live QR lookup.
 - **[Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram)** — Check a draft Instagram caption against the 2,200-character limit for free without an account.
 - **[SoundboardTap](https://soundboardtap.com/)** — Free browser soundboard with 376 synthesized Web Audio pads, a custom pad mixer, and 16-bit WAV export without login.
 - **[Speedtest by Ookla](https://www.speedtest.net/)** — Measure internet connection speed, latency, and jitter.
